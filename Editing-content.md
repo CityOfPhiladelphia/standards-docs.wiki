@@ -1,4 +1,4 @@
-All content lives in the /content folder. Navigate to the page you want to edit. You'll always be able to see the directory you are in by looking at the breadcrumbs.
+All content lives in the `/content` folder. Navigate to the page you want to edit. You'll always be able to see the directory you are in by looking at the breadcrumbs.
 
 
 ## Formatting
