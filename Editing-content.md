@@ -1,0 +1,1 @@
+You can add content directly in the GitHub editor. To format the content, use [markdown](https://help.github.com/articles/basic-writing-and-formatting-syntax/). You can use a previewing tool like [Markdown Live Preview](http://markdownlivepreview.com/).
